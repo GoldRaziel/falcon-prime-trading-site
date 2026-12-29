@@ -141,7 +141,7 @@ h2{margin:0 0 8px; font-size:1.6rem}
   background:#fff;
 }
 .callout__title{font-weight:800; margin-bottom:10px}
-.list{margin:0; padding-left:18px}
+.list{margin:0; padding-inline-start:18px}
 .list li{margin:6px 0}
 
 .imgbox{
@@ -169,4 +169,14 @@ h2{margin:0 0 8px; font-size:1.6rem}
   .grid--3{grid-template-columns:1fr}
   .grid--2{grid-template-columns:1fr}
   .nav{display:none;}
+}
+
+.header__inner { padding-inline: 18px; }
+section[id] { scroll-margin-top: 6rem; }
+[dir="rtl"] body { line-height: 1.75; }
+@media (max-width: 620px) {
+  .header__inner { flex-wrap: wrap; gap: 8px; }
+  .brand__tag { display: none; }
+  .lang { gap: 4px; }
+  .lang__btn { padding: 7px; }
 }
